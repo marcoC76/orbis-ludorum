@@ -14,6 +14,6 @@ Duplica uno de los objetos existentes y usa un `id` único. Los proyectos de eje
 
 ## Publicación
 
-El workflow de GitHub Actions publica automáticamente el contenido de la rama `main` en GitHub Pages. En **Settings → Pages**, selecciona **GitHub Actions** como fuente de despliegue.
+El workflow de GitHub Actions habilita GitHub Pages y publica automáticamente el contenido de la rama `main`.
 
 La biblioteca se puede instalar como PWA y conserva sus archivos principales para abrirse sin conexión después de la primera visita.

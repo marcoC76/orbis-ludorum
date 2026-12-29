@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10151e">
+    <meta name="description" content="Explora el universo de videojuegos de Orbis Ludorum.">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Orbis Ludorum — Game library</title>
+  </head>
+  <body>
+    <div class="console">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Orbis Ludorum, inicio">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+          <span>ORBIS <b>LUDORUM</b></span>
+        </a>
+        <div class="topbar-right">
+          <button class="install-button" id="install-button" type="button" hidden>
+            <span aria-hidden="true">＋</span> Instalar
+          </button>
+          <span class="connection"><i aria-hidden="true"></i> Biblioteca lista</span>
+          <time class="clock" id="clock"></time>
+          <div class="avatar" aria-label="Perfil">OL</div>
+        </div>
+      </header>
+
+      <main>
+        <section class="welcome" aria-labelledby="welcome-title">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> TU UNIVERSO DE JUEGOS</p>
+            <h1 id="welcome-title">Elige tu <span>siguiente mundo.</span></h1>
+            <p class="welcome-copy">Ideas, mundos y aventuras creadas por mí.</p>
+          </div>
+          <label class="search">
+            <span class="sr-only">Buscar juegos</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <input id="search" type="search" placeholder="Buscar en la biblioteca…" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+        </section>
+
+        <section class="featured" aria-labelledby="featured-title">
+          <div class="featured-copy">
+            <div class="featured-label"><span class="live-dot"></span> EN PORTADA <span class="label-divider">/</span> PROYECTO DESTACADO</div>
+            <h2 id="featured-title">Mundos por<br>descubrir<span class="period">.</span></h2>
+            <p>Una colección de experimentos, historias y juegos hechos con imaginación.</p>
+            <button class="feature-button" id="explore-button" type="button">
+              Explorar biblioteca <span aria-hidden="true">↘</span>
+            </button>
+          </div>
+          <div class="feature-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="planet"><div class="planet-ring"></div><span class="planet-shine"></span></div>
+            <div class="spark spark-one">✳</div><div class="spark spark-two">✦</div>
+            <div class="feature-art-caption">PRESS START<br><span>TO EXPLORE</span></div>
+          </div>
+          <div class="featured-index"><span>01</span><i></i><span>03</span></div>
+        </section>
+
+        <section class="library" id="library" aria-labelledby="library-title">
+          <div class="library-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> ESTANTE DIGITAL</p>
+              <h2 id="library-title">Mi biblioteca <span id="game-count"></span></h2>
+            </div>
+            <div class="filters" role="group" aria-label="Filtrar juegos">
+              <button class="filter active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+              <button class="filter" type="button" data-filter="games" aria-pressed="false">Juegos</button>
+              <button class="filter" type="button" data-filter="experiments" aria-pressed="false">Experimentos</button>
+            </div>
+          </div>
+          <div class="game-grid" id="game-grid"></div>
+          <p class="empty-state" id="empty-state" hidden>No hay juegos con ese nombre. Prueba otra búsqueda.</p>
+          <p class="sample-note">Proyectos de muestra: personaliza la lista en <code>app.js</code> con tus juegos y enlaces.</p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>HECHO CON <span class="heart">♥</span> Y MUCHAS LÍNEAS DE CÓDIGO</span>
+        <span>ORBIS LUDORUM <span class="footer-separator">·</span> <span id="year"></span></span>
+      </footer>
+    </div>
+
+    <dialog class="game-dialog" id="game-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Cerrar">×</button>
+      <div class="dialog-art" id="dialog-art" aria-hidden="true"></div>
+      <div class="dialog-content">
+        <p class="eyebrow" id="dialog-category"></p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-description"></p>
+        <div class="dialog-meta"><span id="dialog-genre"></span><span id="dialog-status"></span></div>
+        <a class="dialog-link" id="dialog-link" hidden target="_blank" rel="noopener noreferrer">Abrir proyecto <span aria-hidden="true">↗</span></a>
+      </div>
+    </dialog>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Orbis Ludorum — Game library",
+  "short_name": "Orbis Ludorum",
+  "description": "Una biblioteca personal de videojuegos, mundos y experimentos.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#10151e",
+  "theme_color": "#10151e",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

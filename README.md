@@ -4,13 +4,19 @@ Portafolio web instalable para mostrar videojuegos, mundos y experimentos. Está
 
 ## Personalizar los proyectos
 
-Edita la lista `games` al inicio de `app.js`. Cada proyecto puede definir:
+Edita `games.json` para añadir juegos. Lo mínimo es pegar la URL del repositorio:
 
-- `title`, `type` (`Juego` o `Experimento`), `genre`, `status` y `description`
-- `art` (`car`, `moon` o `circuit`) y los colores de portada en `cover`
-- `link`, con la URL pública del juego o su página de proyecto
+```json
+[
+  {
+    "repo": "https://github.com/usuario/mi-juego"
+  }
+]
+```
 
-Duplica uno de los objetos existentes y usa un `id` único. Los proyectos de ejemplo se pueden reemplazar o eliminar.
+El título se genera a partir del nombre del repositorio. Si quieres personalizar la ficha, también puedes añadir `title`, `description`, `genre`, `status`, `type` (`Juego` o `Experimento`) y `art` (`car`, `moon` o `circuit`). Acepta enlaces públicos con el formato `https://github.com/usuario/repositorio`. Después de guardar y subir el cambio a `main`, el workflow actualiza la página.
+
+El catálogo incluye tres fichas de muestra. Reemplázalas por tus juegos o añade más objetos a la lista.
 
 ## Publicación
 

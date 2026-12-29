@@ -1,0 +1,32 @@
+[
+  {
+    "id": "neon-drift",
+    "title": "Neón Drift",
+    "type": "Juego",
+    "genre": "Carreras · Arcade",
+    "status": "En desarrollo",
+    "description": "Cruza una ciudad eléctrica a toda velocidad y encuentra tu propia línea de carrera.",
+    "art": "car",
+    "cover": "linear-gradient(135deg, #235b68 0%, #25425d 49%, #633e73 100%)"
+  },
+  {
+    "id": "lumenvale",
+    "title": "Lumenvale",
+    "type": "Juego",
+    "genre": "Aventura · Exploración",
+    "status": "Prototipo",
+    "description": "Sigue pequeñas luces a través de un valle olvidado y descubre qué las mantiene encendidas.",
+    "art": "moon",
+    "cover": "linear-gradient(145deg, #7777ab 0%, #394a70 53%, #243849 100%)"
+  },
+  {
+    "id": "circuito-cero",
+    "title": "Circuito Cero",
+    "type": "Experimento",
+    "genre": "Puzzle · Lógica",
+    "status": "Experimento",
+    "description": "Conecta una red de energía con movimientos limitados y cambia las reglas del tablero.",
+    "art": "circuit",
+    "cover": "linear-gradient(140deg, #ba7654 0%, #7c5154 44%, #393a5f 100%)"
+  }
+]
